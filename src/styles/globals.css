@@ -1,0 +1,24 @@
+﻿@tailwind base;
+@tailwind components;
+@tailwind utilities;
+/* Design tokens */
+:root {
+  --bg: #071523;
+  --card: #0c1620;
+  --muted: #94a3b8;
+  --accent: #00ADB5;
+}
+/* Basic resets */
+html, body, #__next { height: 100%; }
+body {
+  @apply bg-[color:var(--bg)] text-gray-200 antialiased;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+/* container */
+.container { max-width: 1100px; margin: 0 auto; padding: 0 1rem; }
+/* small helper */
+.btn {
+  @apply inline-flex items-center gap-2 px-3 py-1 rounded bg-[color:var(--accent)] text-black;
+}
