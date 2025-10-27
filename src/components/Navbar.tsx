@@ -1,6 +1,10 @@
 ﻿'use client';
 import React from 'react';
-export default function Navbar({ darkMode, onToggle }: { darkMode: boolean, onToggle: ()=>void }) {
+type Props = {
+  darkMode: boolean;
+  onToggle: () => void;
+}
+export default function Navbar({ darkMode, onToggle }: Props) {
   return (
     <header className='w-full border-b border-gray-800 py-4 mb-8'>
       <div className='container flex items-center justify-between'>
